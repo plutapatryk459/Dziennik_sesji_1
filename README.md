@@ -15,7 +15,6 @@ Wymagania wstępne
 3. FFmpeg zainstalowany w systemie (wymagany przez bibliotekę Whisper do odczytu plików wideo/audio).
 	• Instalacja w Windows (PowerShell):powershell
 winget install Gyan.FFmpeg
-Używaj kodu z rozwagą.
 4. Klucz API Google Gemini – można go wygenerować bezpłatnie w Google AI Studio.
 
 Instalacja
